@@ -601,7 +601,9 @@ def course_analytics(request, slug):
         )
         score_averages[holes_played] = stats
 
-    hole_totals = defaultdict(lambda: {"relative_total": 0, "strokes_total": 0, "count": 0})
+    hole_totals = defaultdict(
+        lambda: {"relative_total": 0, "strokes_total": 0, "count": 0}
+    )
     score_distribution = {
         "eagle_or_better": 0,
         "birdie": 0,
